@@ -1,6 +1,7 @@
 # Hobo GIS
 
 A minimal Qt and C++ application for learning how QGIS works.
+
 "Hobo"（ほぼ）means "almost" in Japanese: this aims to be an "almost-GIS" with only the bare minimum of features.
 
 ## Development Setup (macOS)
