@@ -1,4 +1,4 @@
-# hobo-gis
+# Hobo GIS
 
 Qt and C++ application to learn how QGIS works.
 
